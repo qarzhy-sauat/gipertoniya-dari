@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Гипертония және микроинсульт: дәрілік препараттар</title>
+<meta name="claude:search" content="Артериялық гипертензия және микроинсульт кезіндегі дәрілік препараттар туралы 7 слайдтық интерактивті медициналық веб-презентация. Гипотензивтік дәрілердің бес тобын ашады, ESH 2023 емдеу алгоритмін қадаммен көрсетеді, инсульттің екінші реттік алдын алуын, дәрілердің өзара әрекеттесуін тексеретін құралды, жағымсыз әсерлер ойынын және науқастың емін талдауды береді. Ақшыл фонда көгілдір-жасыл түсті таблетка, капсула және қалқан суреттері бар слайд-шоу.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f4f9f8;--bg2:#f3f6fd;--card:#fff;--line:#dfe8e6;--ink:#11263a;--soft:#43566a;--dim:#66788b;--acc:#0f7d6f;--acc2:#d5f3ee;--red:#e5383b;--red2:#ffdcd9;--sky:#3f7fd6;--sky2:#dde9fb;--amber:#e28a2b;--amber2:#fde8d3;--plum:#8e5bd6;--plum2:#ece2fa;--dark:#0e2a33;--sh:0 12px 30px -14px #11263a40;--hd:'Manrope','Segoe UI',Arial,sans-serif;--tx:'Inter','Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 var(--tx);overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+h1,h2,h3{font-family:var(--hd);margin:0;line-height:1.08;font-weight:800;letter-spacing:-.015em}
+h2{font-size:clamp(26px,3.2vw,44px);max-width:28ch}
+h3{font-size:clamp(17px,1.35vw,20px);line-height:1.25}
+p{margin:0}
+.lead{font-size:clamp(16px,1.25vw,18px);color:var(--soft);max-width:70ch}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#0b5e53;background:var(--acc2);padding:5px 14px;border-radius:99px;margin-bottom:14px}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.deck{display:flex;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;height:100%;scroll-snap-align:start;overflow-y:auto;overflow-x:hidden;position:relative;padding:clamp(24px,5vh,56px) max(5vw,18px) 104px;background:var(--bg)}
+.slide:nth-child(even){background:var(--bg2)}
+.slide.dark{background:var(--dark);color:#fff;--ink:#fff;--soft:#cfe0e3;--dim:#a6bcc2;--line:#ffffff2a;--card:#ffffff12}
+.dark .tag{background:#ffffff1a;color:#9fe8dc}.dark .tag::before{background:#5fd4c2}
+.in{max-width:1240px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,2.6vh,28px)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:start}
+@media(max-width:880px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,3vw,40px)}
+.hd>div{flex:1}
+.ill{flex:none;width:clamp(110px,16vw,220px);height:auto}
+@media(max-width:520px){.ill{width:84px}}
+.box{background:var(--card);border-radius:22px;padding:clamp(16px,2vw,24px);box-shadow:var(--sh)}
+.src{font-size:13px;color:var(--dim)}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;padding:12px max(3vw,14px);z-index:5;pointer-events:none}
+.bar>*{pointer-events:auto}
+.nb{width:48px;height:48px;flex:none;border-radius:50%;border:0;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:20px;box-shadow:var(--sh)}
+.nb:hover{background:#0b6458}
+.dots{display:flex;gap:2px;background:#ffffffe6;border-radius:99px;padding:2px 10px;margin:0 auto;box-shadow:var(--sh)}
+.dot{width:32px;height:34px;border:0;background:none;display:grid;place-items:center;padding:0}
+.dot i{display:block;width:9px;height:9px;border-radius:99px;background:#c5d3d1;transition:.3s}
+.dot[aria-current=true] i{width:26px;background:var(--acc)}
+.cnt{font:700 15px var(--tx);color:#11263a;background:#ffffffe6;border-radius:99px;padding:8px 12px;min-width:60px;text-align:center;box-shadow:var(--sh)}
+@media(max-width:600px){.dots{display:none}.cnt{margin:0 auto}}
+.prog{position:fixed;top:0;left:0;height:5px;background:var(--acc);z-index:6;transition:width .4s}
+.on .rv{animation:up .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d,0)*110ms)}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.flt{animation:flt 4s ease-in-out infinite}
+.flt2{animation:flt 5s ease-in-out -2s infinite}
+@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.spin{animation:spin 14s linear infinite;transform-origin:center;transform-box:fill-box}
+@keyframes spin{to{transform:rotate(360deg)}}
+.s1 h1{font-size:clamp(30px,3.9vw,56px);max-width:16ch}
+.s1 h1 span{display:block;font-size:.46em;color:#7fe0d1;margin-top:12px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:#ffffff14;border:1px solid #ffffff2a;border-radius:99px;padding:6px 14px;font-size:15px;color:#e3efef}
+.who{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:16px;background:#ffffff12;border-radius:18px;padding:14px 18px}
+.who b{color:#7fe0d1;font-weight:700}
+.hero{width:100%;max-height:66vh}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tb{border:2px solid var(--line);background:var(--card);border-radius:16px;padding:8px 14px;min-height:48px;font-weight:700;display:flex;align-items:center;gap:10px;text-align:left}
+.tb i{font:800 15px var(--hd);font-style:normal;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--c);color:#fff;flex:none}
+.tb[aria-pressed=true]{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 25%,transparent)}
+.det{border-top:8px solid var(--c);display:grid;gap:12px;margin-top:14px}
+.det .kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:700px){.det .kv{grid-template-columns:minmax(0,1fr)}}
+.kv div{background:var(--bg);border-radius:14px;padding:10px 14px;font-size:15px;color:var(--soft)}
+.kv b{display:block;font:800 13px var(--hd);text-transform:uppercase;letter-spacing:.04em;color:var(--c);margin-bottom:2px}
+.slide:nth-child(even) .kv div{background:var(--bg2)}
+.alg{display:grid;gap:10px}
+.st{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;text-align:left;border:2px solid transparent;background:var(--card);border-radius:18px;padding:12px 16px;box-shadow:var(--sh);transition:.2s}
+.st b{font:800 22px var(--hd);width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--acc2);color:#0b5e53}
+.st strong{display:block;font:800 17px var(--hd)}
+.st span{font-size:14px;color:var(--soft)}
+.st[aria-pressed=true]{border-color:var(--acc)}
+.st[aria-pressed=true] b{background:var(--acc);color:#fff}
+.pillrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pl{display:inline-flex;align-items:center;border-radius:99px;padding:6px 14px;font-weight:700;font-size:15px;background:var(--c);color:#11263a}
+.age{display:inline-flex;background:var(--bg);border-radius:99px;padding:5px;flex-wrap:wrap}
+.age button{border:0;background:none;border-radius:99px;padding:9px 16px;min-height:44px;font-weight:700;color:var(--soft)}
+.age button[aria-pressed=true]{background:var(--ink);color:#fff}
+.tgt{font:800 clamp(30px,3.4vw,46px)/1 var(--hd);color:var(--acc);margin:10px 0 4px}
+.drugs{display:flex;flex-wrap:wrap;gap:8px}
+.dg{border:2px solid var(--line);background:var(--card);border-radius:99px;padding:7px 14px;min-height:44px;font-size:15px;font-weight:600;color:var(--soft)}
+.dg[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.ix{border-left:10px solid var(--c);min-height:150px;display:grid;gap:8px;align-content:start}
+.ix .lv{display:inline-block;justify-self:start;font:800 14px var(--hd);padding:4px 12px;border-radius:99px;background:var(--c);color:#fff}
+.leg{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--soft)}
+.leg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;background:var(--c);margin-right:6px;vertical-align:-1px}
+.gm{display:grid;gap:14px}
+.fx{font:800 clamp(22px,2.4vw,32px)/1.2 var(--hd)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.opts button{border:2px solid var(--line);background:var(--card);border-radius:14px;padding:10px 12px;min-height:50px;font-weight:700;text-align:left}
+.opts button.ok{background:var(--acc);border-color:var(--acc);color:#fff}
+.opts button.no{background:var(--red);border-color:var(--red);color:#fff}
+.gbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.score{font:800 17px var(--hd);background:var(--acc);color:#fff;padding:6px 14px;border-radius:99px}
+.nx{border:0;background:var(--ink);color:#fff;border-radius:99px;padding:9px 18px;min-height:44px;font-weight:700}
+.dark .nx{background:#fff;color:#11263a}
+.mon{display:grid;gap:8px}
+.mon div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px;align-items:start;background:var(--card);border-radius:14px;padding:10px 14px;font-size:15px;color:var(--soft);box-shadow:var(--sh)}
+.mon b{font:800 13px var(--hd);background:var(--c);color:#11263a;border-radius:8px;padding:4px 8px;text-align:center}
+.rx{display:grid;gap:10px}
+.rx button{text-align:left;border:0;background:var(--card);border-radius:18px;padding:14px 16px;display:grid;gap:6px;border-left:8px solid var(--c)}
+.rx .dose{font:800 14px var(--hd);color:var(--c)}
+.rx .more{display:none;font-size:15px;color:var(--soft)}
+.rx button[aria-expanded=true] .more{display:grid;gap:4px;animation:up .35s both}
+.rx .hint{font-size:13px;color:var(--dim)}
+.rx button[aria-expanded=true] .hint{display:none}
+.rx .more b{color:var(--ink)}
+.qq{background:var(--card);border-radius:18px;padding:14px 16px;display:none}
+.qq.cur{display:block;animation:up .4s both}
+.qq p{font-weight:700;margin-bottom:8px}
+.qq .qn{font-size:13px;color:var(--dim);margin-bottom:4px}
+.qo{display:flex;flex-wrap:wrap;gap:6px}
+.qo button{border:2px solid var(--line);background:none;border-radius:12px;padding:8px 12px;min-height:42px;font-size:15px;font-weight:600;color:var(--ink);text-align:left}
+.qo button:hover{border-color:#fff}
+.qo button.ok{background:var(--acc);border-color:var(--acc);color:#fff}
+.qo button.no{background:var(--red);border-color:var(--red);color:#fff}
+.qq .why{font-size:15px;color:var(--soft);margin-top:10px;display:none;font-weight:400}
+.qq.done .why{display:block}
+.qq .nx{display:none;margin-top:12px}
+.qq.done .nx{display:inline-block}
+.take{background:var(--acc);color:#fff;border-radius:22px;padding:16px 22px;font:700 clamp(16px,1.4vw,20px)/1.35 var(--hd)}
+@media(prefers-reduced-motion:reduce){.on .rv,.flt,.flt2,.spin,.rx .more,.qq.cur{animation:none!important}.deck{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<main class="deck" id="deck">
+
+<section class="slide dark s1" id="s1" aria-label="Слайд 1">
+<div class="in grid2" style="align-items:center">
+ <div style="display:grid;gap:20px">
+  <div class="rv"><span class="tag">Клиникалық фармакология</span>
+  <h1>Гипертония және микроинсульт кезіндегі дәрілік препараттар<span>Қысымды төмендету және инсульттің қайталануын болдырмау</span></h1></div>
+  <div class="chips rv" style="--d:1"><span>5 негізгі гипотензивтік топ</span><span>ESH 2023 алгоритмі</span><span>Антиагреганттар және статиндер</span><span>Дәрілердің өзара әрекеттесуі</span></div>
+  <div class="who rv" style="--d:2">
+   <b>Орындағандар</b><span>Бердіқожа Ерасыл, Бескемпирова Мадина</span>
+   <b>Факультет</b><span>2009 Педиатрия</span>
+  </div>
+  <p class="src rv" style="--d:3">→ пернесі немесе төмендегі батырма арқылы келесі слайд</p>
+ </div>
+ <svg class="hero rv" style="--d:1" viewBox="0 0 440 420" role="img" aria-label="Көгілдір қалқан ішіндегі жүрек, айналасында қалқыған капсулалар мен таблеткалар">
+  <circle cx="220" cy="210" r="196" fill="#ffffff0d"/>
+  <circle cx="220" cy="210" r="150" fill="none" stroke="#5fd4c2" stroke-width="3" stroke-dasharray="6 14" class="spin"/>
+  <g stroke="#0e2a33" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M220 86l104 40v70c0 70-44 118-104 144-60-26-104-74-104-144v-70z" fill="#f4f9f8"/>
+   <path d="M220 110l82 32v56c0 56-34 96-82 118-48-22-82-62-82-118v-56z" fill="#d5f3ee" stroke-width="0"/>
+   <path d="M220 168c-16-26-60-14-48 18l48 44 48-44c12-32-32-44-48-18z" fill="#e5383b"/>
+   <path d="M150 262h34l12-22 16 40 14-30 10 12h54" fill="none" stroke="#0f7d6f" stroke-width="5"/>
+   <g class="flt"><g transform="rotate(-30 92 120)"><rect x="52" y="100" width="84" height="38" rx="19" fill="#fff"/><path d="M94 100h23a19 19 0 0 1 0 38h-23z" fill="#3f7fd6"/></g></g>
+   <g class="flt2"><circle cx="356" cy="120" r="26" fill="#e28a2b"/><path d="M338 120h36" stroke="#fff"/></g>
+   <g class="flt2"><g transform="rotate(25 360 310)"><rect x="322" y="292" width="78" height="36" rx="18" fill="#fff"/><path d="M361 292h21a18 18 0 0 1 0 36h-21z" fill="#8e5bd6"/></g></g>
+   <g class="flt"><circle cx="86" cy="316" r="22" fill="#5fd4c2"/><circle cx="118" cy="352" r="14" fill="#fff"/></g>
+  </g>
+ </svg>
+</div>
+</section>
+
+<section class="slide" id="s2" aria-label="Слайд 2">
+<div class="in">
+ <div class="hd"><div class="rv"><span class="tag">Гипотензивтік препараттар</span><h2>Қысымды төмендететін 5 негізгі топ</h2>
+  <p class="lead" style="margin-top:10px">ESH 2023 бойынша бес топтың бәрі бірінші қатардағы препараттар. Топты таңдаңыз: әсер механизмі, мысалдар мен дозалар, жағымсыз әсерлер және қарсы көрсетілімдер ашылады.</p></div>
+  <svg class="ill rv" style="--d:1" viewBox="0 0 240 200" role="img" aria-label="Таблеткалары бар дәрі құтысы">
+   <circle cx="120" cy="100" r="94" fill="#fff"/>
+   <g stroke="#11263a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="70" y="40" width="80" height="26" rx="6" fill="#0f7d6f"/>
+    <rect x="62" y="64" width="96" height="112" rx="16" fill="#d5f3ee"/>
+    <rect x="76" y="96" width="68" height="48" rx="8" fill="#fff"/>
+    <path d="M96 120h28M110 106v28" stroke="#e5383b" stroke-width="6"/>
+    <g class="flt"><circle cx="186" cy="150" r="18" fill="#e28a2b"/><path d="M172 150h28" stroke="#fff"/></g>
+    <g class="flt2"><g transform="rotate(-35 188 70)"><rect x="166" y="58" width="48" height="24" rx="12" fill="#fff"/><path d="M190 58h12a12 12 0 0 1 0 24h-12z" fill="#3f7fd6"/></g></g>
+   </g>
+  </svg></div>
+ <div class="rv" style="--d:1"><div class="tabs" id="ctabs"></div>
+ <div class="box det" id="cdet" aria-live="polite"></div></div>
+</div>
+</section>
+
+<section class="slide" id="s3" aria-label="Слайд 3">
+<div class="in">
+ <div class="rv"><span class="tag">Емдеу алгоритмі</span><h2>Бір таблеткадан емес, біріктірілген емнен бастау</h2></div>
+ <div class="grid2">
+  <div class="rv" style="--d:1">
+   <div class="alg" id="alg"></div>
+   <div class="box" id="algd" style="margin-top:12px" aria-live="polite"></div>
+  </div>
+  <div class="rv" style="--d:2;display:grid;gap:14px">
+   <div class="box">
+    <h3>Мақсатты қан қысымы (ESH 2023) — жасты таңдаңыз</h3>
+    <div class="age" id="age" style="margin-top:12px"><button data-i="0" aria-pressed="true">18–64 жас</button><button data-i="1" aria-pressed="false">65–79 жас</button><button data-i="2" aria-pressed="false">≥80 жас</button></div>
+    <div id="aged" aria-live="polite"></div>
+   </div>
+   <div class="box" style="border-left:8px solid var(--red)">
+    <h3>Біріктіруге болмайды</h3>
+    <p style="color:var(--soft);margin-top:6px"><b style="color:var(--ink)">иАПФ + АРБ</b> — пайдасы жоқ, гиперкалиемия мен бүйрек зақымының қаупі артады. Қысымды тым тез түсіру де қауіпті: мидың қанмен қамтылуы нашарлайды.</p>
+   </div>
+  </div>
+ </div>
+ <p class="src">Монотерапия тек төмен қауіпті 1-дәрежелі гипертензияда, әлсіз және 80 жастан асқан науқастарда қолданылады. Бета-блокаторлар нақты көрсетілім болғанда (стенокардия, жүрек жеткіліксіздігі, жыбыр аритмиясы) кез келген қадамда қосылады.</p>
+</div>
+</section>
+
+<section class="slide" id="s4" aria-label="Слайд 4">
+<div class="in">
+ <div class="hd"><div class="rv"><span class="tag">Микроинсульттен кейін</span><h2>Инсульттің қайталануын болдырмайтын төрт тірек</h2>
+  <p class="lead" style="margin-top:10px">ТИШ немесе шағын инсульттен кейінгі ем тек қысымды емес, тромбоздың, атеросклероздың және эмболияның алдын алуды да қамтиды.</p></div>
+  <svg class="ill rv" style="--d:1" viewBox="0 0 240 200" role="img" aria-label="Ми және оны қорғайтын қалқан">
+   <circle cx="120" cy="100" r="94" fill="#fff"/>
+   <g stroke="#11263a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M40 110c-10-36 18-66 52-64 9-12 41-12 52 2 27 0 41 27 32 50 11 18-4 43-27 41-11 16-41 18-54 4-29 9-59-7-55-33z" fill="#ffdcd9"/>
+    <path d="M86 58q12 18 0 36M130 56q-9 23 9 39M70 116q22-7 36 9M124 120q14-14 36-4" fill="none" stroke="#e5383b"/>
+    <path d="M176 92l38 14v26c0 26-16 44-38 54-22-10-38-28-38-54v-26z" fill="#0f7d6f"/>
+    <path d="M162 128l10 10 20-22" fill="none" stroke="#fff" stroke-width="6"/>
+   </g>
+  </svg></div>
+ <div class="rv" style="--d:1"><div class="tabs" id="ptabs"></div>
+ <div class="box det" id="pdet" aria-live="polite"></div></div>
+</div>
+</section>
+
+<section class="slide" id="s5" aria-label="Слайд 5">
+<div class="in">
+ <div class="rv"><span class="tag">Өзара әрекеттесу</span><h2>Екі дәріні таңдаңыз — бірге қабылдауға бола ма?</h2></div>
+ <div class="grid2">
+  <div class="rv" style="--d:1;display:grid;gap:12px">
+   <div class="drugs" id="drugs"></div>
+   <div class="leg"><span style="--c:var(--acc)">Ұтымды комбинация</span><span style="--c:var(--amber)">Сақтықпен, бақылаумен</span><span style="--c:var(--red)">Қауіпті немесе тыйым салынған</span></div>
+  </div>
+  <div class="box ix rv" id="ix" style="--d:2" aria-live="polite"></div>
+ </div>
+ <p class="src">Тізім оқу мақсатында қысқартылған. Нақты науқаста дәрі нұсқаулығын және өзара әрекеттесу анықтамалығын тексеру міндетті.</p>
+</div>
+</section>
+
+<section class="slide" id="s6" aria-label="Слайд 6">
+<div class="in">
+ <div class="rv"><span class="tag">Жағымсыз әсерлер және бақылау</span><h2>Ойын: бұл жағымсыз әсер қай дәріден?</h2></div>
+ <div class="grid2">
+  <div class="box gm rv" style="--d:1">
+   <div class="gbar"><span class="src" id="gnum"></span><span class="score" id="gsc">0 / 7</span></div>
+   <p class="fx" id="gfx"></p>
+   <div class="opts" id="gopt"></div>
+   <p id="gwhy" style="color:var(--soft);min-height:48px" aria-live="polite"></p>
+   <div><button class="nx" id="gnx" hidden>Келесі →</button></div>
+  </div>
+  <div class="rv" style="--d:2">
+   <h3 style="margin-bottom:10px">Емдеу кезінде нені бақылау керек</h3>
+   <div class="mon">
+    <div><b style="--c:var(--acc2)">иАПФ / АРБ</b><span>Ем басталғаннан кейін 2–4 аптада креатинин мен калий. Креатинин 30%-дан артық өссе — бүйрек артериясының стенозын іздеу.</span></div>
+    <div><b style="--c:var(--plum2)">Диуретик</b><span>Калий, натрий, несеп қышқылы, глюкоза. Егде жаста гипонатриемия жиі кездеседі.</span></div>
+    <div><b style="--c:var(--amber2)">Статин</b><span>Липидтер 4–12 аптадан кейін; бұлшықет ауырса — КФК, бауыр ферменттері (АЛТ).</span></div>
+    <div><b style="--c:var(--red2)">Антиагрегант</b><span>Қан кету белгілері, қара нәжіс, гемоглобин. Ота алдында хирургке міндетті түрде айту.</span></div>
+    <div><b style="--c:var(--sky2)">Барлығы</b><span>Үйде қысымды өлшеу күнделігі, ортостатикалық гипотензия (тұрғанда бас айналу).</span></div>
+   </div>
+  </div>
+ </div>
+</div>
+</section>
+
+<section class="slide dark" id="s7" aria-label="Слайд 7">
+<div class="in">
+ <div class="rv"><span class="tag">Клиникалық жағдайға қайта оралу</span><h2>Акылбек Смагуловтың дәрілерін талдау</h2></div>
+ <div class="grid2">
+  <div class="rx rv" id="rx" style="--d:1"></div>
+  <div class="rv" style="--d:2;display:grid;gap:12px">
+   <div class="gbar"><h3>Өзіңізді тексеріңіз</h3><span class="score" id="score">0 / 4</span></div>
+   <div id="qz"></div>
+  </div>
+ </div>
+ <p class="take rv" style="--d:3">Түйін: гипертония мен микроинсульттен кейінгі ем — бір дәрі емес, жүйе: біріктірілген гипотензивтік ем + антиагрегант (немесе антикоагулянт) + статин + темекіден бас тарту. Дәріні тек дәрігер тағайындайды.</p>
+</div>
+</section>
+
+</main>
+<nav class="bar" aria-label="Слайдтар">
+ <button class="nb" id="prev" aria-label="Алдыңғы слайд">←</button>
+ <div class="dots" id="dots"></div>
+ <span class="cnt" id="cnt">1 / 7</span>
+ <button class="nb" id="fs" aria-label="Толық экран">⤢</button>
+ <button class="nb" id="next" aria-label="Келесі слайд">→</button>
+</nav>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const deck=$('#deck'),slides=$$('.slide'),N=slides.length,rm=matchMedia('(prefers-reduced-motion: reduce)');
+let cur=-1;
+$('#dots').innerHTML=slides.map((s,i)=>`<button class="dot" data-i="${i}" aria-label="${i+1}-слайд"><i></i></button>`).join('');
+const go=(i,inst)=>{i=Math.max(0,Math.min(N-1,i));deck.scrollTo({left:i*deck.clientWidth,behavior:inst||rm.matches?'auto':'smooth'})};
+const mark=i=>{if(i===cur)return;cur=i;$$('.dot').forEach((d,k)=>d.setAttribute('aria-current',k===i));$('#cnt').textContent=`${i+1} / ${N}`;$('#prog').style.width=((i+1)/N*100)+'%';slides.forEach((s,k)=>s.classList.toggle('on',k===i));try{if(location.hash!=='#s'+(i+1))history.replaceState(null,'','#s'+(i+1))}catch(e){}};
+$('#dots').onclick=e=>{const b=e.target.closest('.dot');if(b)go(+b.dataset.i)};
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
+$('#fs').onclick=()=>{try{const p=document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();p&&p.catch&&p.catch(()=>{})}catch(e){}};
+addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea'))return;
+ if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(cur+1)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1)}
+ else if(e.key==='Home'){e.preventDefault();go(0)}else if(e.key==='End'){e.preventDefault();go(N-1)}});
+deck.addEventListener('scroll',()=>mark(Math.round(deck.scrollLeft/deck.clientWidth)),{passive:true});
+const fromHash=()=>{const m=/^#s(\d+)$/.exec(location.hash);const i=m?+m[1]-1:0;if(i>=0&&i<N){go(i,true);mark(i)}};
+addEventListener('hashchange',fromHash);requestAnimationFrame(fromHash);
+new ResizeObserver(()=>{if(cur>=0)deck.scrollTo({left:cur*deck.clientWidth})}).observe(deck);
+
+const tabSet=(tabsEl,detEl,data,start)=>{
+ tabsEl.innerHTML=data.map((d,i)=>`<button class="tb" style="--c:${d.c}" data-i="${i}" aria-pressed="false"><i>${d.k}</i>${d.n}</button>`).join('');
+ const pick=i=>{[...tabsEl.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));const d=data[i];detEl.style.setProperty('--c',d.c);detEl.innerHTML=`<h3>${d.t}</h3><div class="kv">${d.f.map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join('')}</div>`};
+ tabsEl.onclick=e=>{const b=e.target.closest('.tb');if(b)pick(+b.dataset.i)};pick(start||0)};
+
+tabSet($('#ctabs'),$('#cdet'),[
+ {k:'A',n:'иАПФ',c:'#0f7d6f',t:'Ангиотензин айналдырушы фермент тежегіштері (иАПФ)',f:[['Механизм','Ангиотензин I-дің ангиотензин II-ге айналуын тежейді: тамыр кеңейеді, альдостерон азаяды.'],['Мысалдар','Эналаприл 5–40 мг, лизиноприл 10–40 мг, периндоприл 4–10 мг, рамиприл 2,5–10 мг тәулігіне.'],['Жағымсыз әсерлер','Құрғақ жөтел (брадикинин), гиперкалиемия, креатининнің өсуі, сирек — ангионевроздық ісіну.'],['Қарсы көрсетілімдер','Жүктілік, ангиоедема анамнезі, екі жақты бүйрек артериясының стенозы, гиперкалиемия.'],['Қашан таңдалады','Қант диабеті, протеинурия, жүрек жеткіліксіздігі, инфаркттан және инсульттен кейін.'],['Есте сақта','Инсульттен кейін периндоприл + индапамид қайталанған инсульт қаупін азайтқан (PROGRESS зерттеуі).']]},
+ {k:'A',n:'АРБ (сартандар)',c:'#3f7fd6',t:'Ангиотензин II рецепторларының блокаторлары (АРБ)',f:[['Механизм','AT1 рецепторларын бөгейді: ангиотензин II тамырды тарылта алмайды.'],['Мысалдар','Лозартан 50–100 мг, валсартан 80–320 мг, кандесартан 8–32 мг, телмисартан 40–80 мг.'],['Жағымсыз әсерлер','Гиперкалиемия, бас айналу, креатининнің өсуі. Жөтел бермейді.'],['Қарсы көрсетілімдер','Жүктілік, екі жақты бүйрек артериясының стенозы, гиперкалиемия.'],['Қашан таңдалады','иАПФ-тің көрсетілімдері сияқты; иАПФ жөтел бергенде — бірінші нұсқа.'],['Есте сақта','иАПФ-пен бірге тағайындалмайды.']]},
+ {k:'C',n:'Кальций антагонистері',c:'#c86d12',t:'Кальций өзекшелерінің блокаторлары (КӨБ)',f:[['Механизм','L-типті кальций өзекшелерін бөгеп, артериолаларды кеңейтеді.'],['Мысалдар','Дигидропиридиндер: амлодипин 5–10 мг, нифедипин ретард 30–60 мг. Дигидропиридин еместер: верапамил, дилтиазем.'],['Жағымсыз әсерлер','Тобық ісінуі, бас ауыруы, беттің қызаруы; верапамил — іш қату, брадикардия.'],['Қарсы көрсетілімдер','Верапамил мен дилтиазем: лақтыру фракциясы төмен жүрек жеткіліксіздігі, II–III дәрежелі AV блокада.'],['Қашан таңдалады','Егде жас, оқшауланған систолалық гипертензия, стенокардия, инсульттің алдын алу.'],['Есте сақта','Амлодипин + иАПФ/АРБ — ең жиі қолданылатын бекітілген комбинация.']]},
+ {k:'D',n:'Диуретиктер',c:'#8e5bd6',t:'Тиазидтік және тиазид тәрізді диуретиктер',f:[['Механизм','Дистальды өзекшеде Na⁺/Cl⁻ тасымалдаушысын тежеп, натрий мен суды шығарады.'],['Мысалдар','Гидрохлоротиазид 12,5–25 мг, хлорталидон 12,5–25 мг, индапамид ретард 1,5 мг, бендрофлуметиазид 2,5 мг (науқаста).'],['Жағымсыз әсерлер','Гипокалиемия, гипонатриемия, гиперурикемия (подагра), гипергликемия.'],['Қарсы көрсетілімдер','Подагра, ауыр гипокалиемия немесе гипонатриемия.'],['Қашан таңдалады','Егде жас, жүрек жеткіліксіздігі, инсульттен кейін.'],['Есте сақта','Калий жоғалтуды иАПФ/АРБ ішінара теңестіреді — сондықтан олар жақсы серіктер.']]},
+ {k:'B',n:'Бета-блокаторлар',c:'#e5383b',t:'Бета-адреноблокаторлар',f:[['Механизм','β1 рецепторларын бөгеп, жүрек соғу жиілігін және ренин бөлінуін азайтады.'],['Мысалдар','Бисопролол 2,5–10 мг, метопролол сукцинат 50–200 мг, небиволол 5 мг.'],['Жағымсыз әсерлер','Брадикардия, шаршау, бронх спазмы, суық аяқ-қол, эректильді дисфункция.'],['Қарсы көрсетілімдер','Бронх демікпесі (селективті еместер), II–III дәрежелі AV блокада, ауыр брадикардия.'],['Қашан таңдалады','Стенокардия, инфаркттан кейін, жүрек жеткіліксіздігі, жыбыр аритмиясы (жиілікті бақылау).'],['Есте сақта','Кенет тоқтатуға болмайды — «тоқтату синдромы» (тахикардия, стенокардия).']]}
+],0);
+
+const ALG=[['1','Бастапқы ем: 2 дәрі бір таблеткада','иАПФ немесе АРБ + КӨБ немесе тиазид тәрізді диуретик','Көп науқаста ем бірден екі дәрінің бекітілген комбинациясынан басталады. Бір таблетка емді ұстануды жақсартады, ал аз дозалы екі дәрі бір дәрінің жоғары дозасынан тиімдірек және жағымсыз әсері аз.',[['иАПФ/АРБ','var(--acc2)'],['КӨБ немесе диуретик','var(--amber2)']]],
+ ['2','Үш дәрі','иАПФ немесе АРБ + КӨБ + тиазид тәрізді диуретик','Мақсатқа 2–3 айда жетпесе, үш дәрілік комбинацияға көшеді (жақсырақ бір таблеткада).',[['иАПФ/АРБ','var(--acc2)'],['КӨБ','var(--amber2)'],['Диуретик','var(--plum2)']]],
+ ['3','Резистентті гипертензия','Үш дәріге + спиронолактон','Үш дәрі толық дозада қысымды түсірмесе, спиронолактон қосылады (басқа нұсқалар: бета-блокатор, альфа-блокатор, амилорид). Алдымен дәріні дұрыс қабылдауын және «ақ халат» эффектісін тексеру керек.',[['3 дәрі','var(--acc2)'],['+ спиронолактон','var(--red2)']]]];
+const alg=$('#alg');alg.innerHTML=ALG.map((a,i)=>`<button class="st" data-i="${i}" aria-pressed="false"><b>${a[0]}</b><span><strong>${a[1]}</strong>${a[2]}</span></button>`).join('');
+const pickA=i=>{[...alg.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));const a=ALG[i];$('#algd').innerHTML=`<p style="color:var(--soft)">${a[3]}</p><div class="pillrow">${a[4].map(p=>`<span class="pl" style="--c:${p[1]}">${p[0]}</span>`).join('')}</div>`};
+alg.onclick=e=>{const b=e.target.closest('.st');if(b)pickA(+b.dataset.i)};pickA(0);
+const AGE=[['<130/80','Көп науқаста систолалық қысымды 120–129 мм сын. бағ.-қа дейін, егер жақсы көтерсе.'],['<140/80','Систолалық 130–139; жақсы көтерсе, 120–129-ға дейін түсіруге болады.'],['140–150','Систолалық қысым 140–150; жақсы көтерсе, 130–139. Ортостатикалық гипотензиядан сақтану.']];
+const age=$('#age');const pickG=i=>{[...age.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));$('#aged').innerHTML=`<p class="tgt">${AGE[i][0]}</p><p style="color:var(--soft)">${AGE[i][1]} Инсульт/ТИШ-тен кейін көп нұсқаулық &lt;130/80 ұсынады.</p>`};
+age.onclick=e=>{const b=e.target.closest('button');if(b)pickG(+b.dataset.i)};pickG(0);
+
+tabSet($('#ptabs'),$('#pdet'),[
+ {k:'1',n:'Антиагреганттар',c:'#e5383b',t:'Тромбоциттердің жабысуын тежеу',f:[['Аспирин','75–100 мг тәулігіне (науқас 75 мг қабылдайды). Циклооксигеназаны қайтымсыз тежейді.'],['Клопидогрел','75 мг тәулігіне — аспиринге балама немесе оны көтере алмағанда.'],['Қос антиагреганттық ем','Шағын инсульт (NIHSS ≤3) немесе жоғары қауіпті ТИШ (ABCD² ≥4): аспирин + клопидогрел 21 күн, алғашқы 24 сағатта бастау.'],['Кейін','21 күннен соң бір антиагрегантқа көшу — ұзақ қос ем қан кету қаупін арттырады.']]},
+ {k:'2',n:'Статиндер',c:'#c86d12',t:'Липидтерді төмендету',f:[['Жоғары қарқынды','Аторвастатин 40–80 мг, розувастатин 20–40 мг — атеросклероздық инсульттен кейін ұсынылады.'],['Орташа қарқынды','Симвастатин 20–40 мг (науқаста 40 мг түнде), аторвастатин 10–20 мг.'],['Мақсат','ТТЛП-холестерин &lt;1,8 ммоль/л (AHA/ASA 2021).'],['Жеткіліксіз болса','Статинге эзетимиб қосылады.']]},
+ {k:'3',n:'Антикоагулянттар',c:'#8e5bd6',t:'Жыбыр аритмиясы болса — антиагрегант емес, антикоагулянт',f:[['Неге','Жыбыр аритмиясында тромб жүрекшеде түзіліп, миға эмболия береді. Аспирин мұндайда жеткіліксіз.'],['Препараттар','Тікелей ауызша антикоагулянттар: апиксабан, ривароксабан, дабигатран, эдоксабан; немесе варфарин (ХҚҚ 2–3).'],['Ескерту','Антиагрегантпен әдетте біріктірілмейді — қан кету қаупі күрт артады.'],['Тексеру','Инсульттен кейін ЭКГ және Холтер мониторлау — жасырын жыбыр аритмиясын іздеу.']]},
+ {k:'4',n:'Қысымды бақылау',c:'#0f7d6f',t:'Инсульттен кейінгі гипотензивтік ем',f:[['Мақсат','Көп науқаста &lt;130/80 мм сын. бағ. (AHA/ASA 2021).'],['Таңдау','иАПФ немесе АРБ + тиазид тәрізді диуретик (периндоприл + индапамид — PROGRESS), қажет болса КӨБ.'],['Қашан бастау','ТИШ-тен кейін бірден; инсульттен кейін — неврологиялық жағдай тұрақтанғаннан соң бірнеше күнде.'],['Өмір салты','Темекіден бас тарту, тұз &lt;5 г/тәу, алкогольді шектеу, белсенділік 150 мин/апта.']]}
+],0);
+
+const DR=['иАПФ (эналаприл)','АРБ (лозартан)','Амлодипин','Тиазид (гидрохлоротиазид)','Бисопролол','Верапамил','Спиронолактон','Симвастатин','Аспирин','Клопидогрел','Ибупрофен (ҚҚСП)','Кларитромицин'];
+const G='var(--acc)',A='var(--amber)',R='var(--red)';
+const IX={'0-1':[R,'Тыйым салынған','Біріктірудің пайдасы жоқ: гиперкалиемия, гипотензия және бүйрек жеткіліксіздігі қаупі артады.'],
+ '0-2':[G,'Ұтымды','Ұсынылатын бекітілген комбинация; иАПФ амлодипиннен болатын тобық ісінуін азайтады.'],'1-2':[G,'Ұтымды','Ұсынылатын бекітілген комбинация (мысалы, лозартан + амлодипин).'],
+ '0-3':[G,'Ұтымды','Ұсынылатын комбинация: әсерлер қосылады, калий балансы ішінара теңеседі.'],'1-3':[G,'Ұтымды','Ұсынылатын комбинация (мысалы, лозартан + гидрохлоротиазид).'],
+ '2-3':[G,'Ұтымды','Қолдануға болатын комбинация, әсіресе егде жаста.'],'2-4':[G,'Ұтымды','Стенокардия бар науқасқа жақсы комбинация.'],
+ '0-6':[A,'Сақтықпен','Гиперкалиемия қаупі: калий мен креатининді жиі бақылау керек.'],'1-6':[A,'Сақтықпен','Гиперкалиемия қаупі: калий мен креатининді жиі бақылау керек.'],
+ '3-6':[G,'Ұтымды','Резистентті гипертензияда қолданылады; калий жоғалту мен жинау бір-бірін теңестіреді.'],
+ '4-5':[R,'Қауіпті','Брадикардия, AV блокада, жүрек жеткіліксіздігінің өршуі. Біріктірмеу керек.'],
+ '2-7':[A,'Сақтықпен','Симвастатин дозасы тәулігіне 20 мг-нан аспауы керек — миопатия қаупі.'],'5-7':[A,'Сақтықпен','Верапамил симвастатин деңгейін көтереді: доза тәулігіне 10 мг-нан аспауы керек.'],
+ '7-11':[R,'Тыйым салынған','Кларитромицин CYP3A4-ті тежейді: симвастатин жиналып, рабдомиолиз дамуы мүмкін. Антибиотик кезінде статинді уақытша тоқтату керек.'],
+ '8-9':[A,'Сақтықпен','Қос антиагреганттық ем тек көрсетілім болса және қысқа мерзімге (шағын инсульттен кейін 21 күн) — қан кету қаупі.'],
+ '8-10':[A,'Сақтықпен','Асқазан-ішектен қан кету қаупі артады; ибупрофен аспириннің антиагреганттық әсерін әлсіретуі мүмкін.'],'9-10':[A,'Сақтықпен','Қан кету қаупі артады.'],
+ '0-10':[A,'Сақтықпен','ҚҚСП гипотензивтік әсерді төмендетеді және бүйрекке зиян; диуретикпен бірге — «үштік соққы» (жедел бүйрек зақымы).'],'1-10':[A,'Сақтықпен','ҚҚСП гипотензивтік әсерді төмендетеді және бүйрекке зиян; диуретикпен бірге — «үштік соққы».'],
+ '3-10':[A,'Сақтықпен','ҚҚСП натрийді ұстап, диуретиктің әсерін әлсіретеді.'],'6-10':[A,'Сақтықпен','Гиперкалиемия және бүйрек зақымы қаупі.']};
+const sel=[3,7];const drugs=$('#drugs');
+const drawD=()=>{drugs.innerHTML=DR.map((d,i)=>`<button class="dg" data-i="${i}" aria-pressed="${sel.includes(i)}">${d}</button>`).join('');const ix=$('#ix');
+ if(sel.length<2){ix.style.setProperty('--c','var(--line)');ix.innerHTML=`<h3>${sel.length?DR[sel[0]]+' + ?':'Екі дәріні таңдаңыз'}</h3><p style="color:var(--soft)">Тізімнен екінші дәріні басыңыз.</p>`;return}
+ const r=IX[[...sel].sort((a,b)=>a-b).join('-')];
+ ix.style.setProperty('--c',r?r[0]:'var(--sky)');
+ ix.innerHTML=`<span class="lv">${r?r[1]:'Маңызды әрекеттесу белгіленбеген'}</span><h3>${DR[sel[0]]} + ${DR[sel[1]]}</h3><p style="color:var(--soft)">${r?r[2]:'Бұл қысқа тізімде маңызды өзара әрекеттесу жоқ. Дегенмен әр науқаста дозаны, бүйрек пен бауыр қызметін ескеру керек.'}</p>`};
+drugs.onclick=e=>{const b=e.target.closest('.dg');if(!b)return;const i=+b.dataset.i,p=sel.indexOf(i);if(p>=0)sel.splice(p,1);else{sel.push(i);if(sel.length>2)sel.shift()}drawD()};drawD();
+
+const CL=['иАПФ','Амлодипин (КӨБ)','Тиазидтік диуретик','Бета-блокатор','Статин','Аспирин','Спиронолактон'];
+const GM=[['Құрғақ, қытықтайтын жөтел',0,'Брадикинин жиналады. Шешімі — АРБ-ға ауыстыру.'],['Тобықтың ісінуі',1,'Артериолалар кеңейіп, капиллярлық қысым артады; иАПФ/АРБ қосу ісінуді азайтады.'],['Гипокалиемия және подагра ұстамасы',2,'Тиазидтер калийді шығарып, несеп қышқылын жоғарылатады.'],['Брадикардия және бронх спазмы',3,'β1 және β2 рецепторларының бөгелуі; демікпеде абай болу керек.'],['Бұлшықеттің ауыруы, КФК жоғарылауы',4,'Миопатия; ауыр түрі — рабдомиолиз. CYP3A4 тежегіштерімен қаупі артады.'],['Асқазаннан қан кету, қара нәжіс',5,'Тромбоциттер тежеліп, асқазан шырышты қабатының қорғанысы әлсірейді; протон помпасы тежегішін қосуды қарастыру.'],['Гиперкалиемия және гинекомастия',6,'Альдостерон антагонисті калийді ұстайды; гинекомастия — антиандрогендік әсер.']];
+let gi=0,gs=0,gd=false;
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const drawG=()=>{const g=GM[gi];gd=false;$('#gnum').textContent=`${gi+1}-тапсырма / ${GM.length}`;$('#gfx').textContent=g[0];$('#gwhy').textContent='';$('#gnx').hidden=true;
+ const o=shuf([g[1],...shuf(CL.map((c,i)=>i).filter(i=>i!==g[1])).slice(0,3)]);
+ $('#gopt').innerHTML=o.map(i=>`<button data-i="${i}">${CL[i]}</button>`).join('')};
+$('#gopt').onclick=e=>{const b=e.target.closest('button');if(!b||gd)return;gd=true;const g=GM[gi],i=+b.dataset.i;
+ [...$('#gopt').children].forEach(x=>{if(+x.dataset.i===g[1])x.classList.add('ok');else if(x===b)x.classList.add('no')});
+ if(i===g[1])gs++;$('#gsc').textContent=`${gs} / ${GM.length}`;$('#gwhy').innerHTML=`<b style="color:var(--ink)">${CL[g[1]]}.</b> ${g[2]}`;
+ const n=$('#gnx');n.hidden=false;n.textContent=gi<GM.length-1?'Келесі →':'Қайта ойнау ↺'};
+$('#gnx').onclick=()=>{if(gi<GM.length-1)gi++;else{gi=0;gs=0;$('#gsc').textContent=`0 / ${GM.length}`}drawG()};drawG();
+
+const RX=[['Бендрофлуметиазид','2,5 мг · күніне 1 рет','#c9b6ff','Тиазидтік диуретик — инсульттен кейін тиімді топ.','Бір дәрімен мақсатқа жету сирек: нұсқаулық бойынша иАПФ/АРБ қосуды қарастыру керек (PROGRESS). Шокта калий мен натрий міндетті тексеріледі.'],
+ ['Симвастатин','40 мг · түнде','#ffc98a','Орташа қарқынды статин.','Микроинсульттен кейін жоғары қарқынды статин (аторвастатин 40–80 мг) және ТТЛП &lt;1,8 ммоль/л ұсынылады. Амлодипин қосылса, симвастатин ≤20 мг.'],
+ ['Аспирин','75 мг · таңертең','#ffb0ab','Екінші реттік алдын алу — дұрыс таңдау.','Аневризма жарылып, қан кеткенде аспирин қан кетуді күшейтеді: анестезиолог пен хирургке міндетті түрде айту керек. Жыбыр аритмиясы анықталса — антикоагулянтқа көшу.']];
+const rx=$('#rx');rx.innerHTML=RX.map(r=>`<button style="--c:${r[2]}" aria-expanded="false"><span class="dose">${r[1]}</span><h3>${r[0]}</h3><span class="hint">Талдауды ашу үшін басыңыз</span><span class="more"><span><b>Не жақсы:</b> ${r[3]}</span><span><b>Не ескеру керек:</b> ${r[4]}</span></span></button>`).join('');
+rx.onclick=e=>{const b=e.target.closest('button');if(b)b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')!=='true')};
+
+const QZ=[['Қай комбинацияға тыйым салынған?',['иАПФ + амлодипин','иАПФ + АРБ','АРБ + тиазид'],1,'иАПФ пен АРБ бірге берілмейді: пайдасы жоқ, гиперкалиемия мен бүйрек зақымы қаупі артады.'],
+ ['иАПФ қабылдайтын науқаста құрғақ жөтел пайда болды. Не істеу керек?',['АРБ-ға ауыстыру','Дозаны екі есе көбейту','Жөтелге қарсы сироп беру'],0,'Жөтел — брадикинин әсері. АРБ бұл әсерді бермейді.'],
+ ['ТИШ болған науқаста жыбыр аритмиясы анықталды. Тромбоздың алдын алуға не таңдалады?',['Аспирин','Клопидогрел','Ауызша антикоагулянт (мысалы, апиксабан)'],2,'Жыбыр аритмиясындағы кардиоэмболияда антиагрегант жеткіліксіз — антикоагулянт қажет.'],
+ ['Симвастатин амлодипинмен бірге қабылданса, ең жоғары тәуліктік доза қанша?',['20 мг','40 мг','80 мг'],0,'Амлодипин симвастатиннің қандағы деңгейін көтереді, сондықтан доза 20 мг-мен шектеледі.']];
+let sc=0;const qz=$('#qz');
+qz.innerHTML=QZ.map((q,i)=>`<div class="qq${i?'':' cur'}" data-i="${i}"><p class="qn">${i+1}-сұрақ / ${QZ.length}</p><p>${q[0]}</p><div class="qo">${q[1].map((o,k)=>`<button data-k="${k}">${o}</button>`).join('')}</div><p class="why">${q[3]}</p><button class="nx">${i<QZ.length-1?'Келесі сұрақ →':'Қайта бастау ↺'}</button></div>`).join('');
+const cards=[...qz.querySelectorAll('.qq')];
+qz.onclick=e=>{const n=e.target.closest('.nx');
+ if(n){const c=n.closest('.qq'),i=+c.dataset.i;c.classList.remove('cur');if(i<QZ.length-1)cards[i+1].classList.add('cur');else{sc=0;$('#score').textContent=`0 / ${QZ.length}`;cards.forEach(x=>{x.classList.remove('done');x.querySelectorAll('.qo button').forEach(y=>y.className='')});cards[0].classList.add('cur')}return}
+ const b=e.target.closest('.qo button');if(!b)return;const card=b.closest('.qq');if(card.classList.contains('done'))return;const q=QZ[+card.dataset.i],k=+b.dataset.k;
+ card.classList.add('done');[...b.parentElement.children].forEach((x,j)=>{if(j===q[2])x.classList.add('ok');else if(x===b)x.classList.add('no')});if(k===q[2])sc++;$('#score').textContent=`${sc} / ${QZ.length}`};
+}
+</script>
+</body>
+</html>
